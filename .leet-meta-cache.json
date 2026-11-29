@@ -228,6 +228,17 @@
       "Floyd's Cycle Finding Algorithm"
     ]
   },
+  "house-robber-iii": {
+    "difficulty": "Medium",
+    "title": "House Robber III",
+    "topics": [
+      "Dynamic Programming",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree",
+      "DP on Trees"
+    ]
+  },
   "intersection-of-two-linked-lists": {
     "difficulty": "Easy",
     "title": "Intersection of Two Linked Lists",

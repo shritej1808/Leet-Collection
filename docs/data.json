@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:59:49+00:00",
+  "generated_at": "2026-11-29T07:37:19+00:00",
   "repo": "shritej1808/Leet-Collection",
   "problems": [
     {
@@ -865,6 +865,28 @@
       "raw_url": "https://raw.githubusercontent.com/shritej1808/Leet-Collection/main/328-odd-even-linked-list/odd-even-linked-list.java",
       "github_url": "https://github.com/shritej1808/Leet-Collection/tree/main/328-odd-even-linked-list",
       "leetcode_url": "https://leetcode.com/problems/odd-even-linked-list/"
+    },
+    {
+      "number": 337,
+      "slug": "house-robber-iii",
+      "folder": "337-house-robber-iii",
+      "title": "House Robber III",
+      "difficulty": "Medium",
+      "topics": [
+        "Dynamic Programming",
+        "Tree",
+        "Depth-First Search",
+        "Binary Tree",
+        "DP on Trees"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "solution_file": "house-robber-iii.java",
+      "date": "2026-11-29",
+      "raw_url": "https://raw.githubusercontent.com/shritej1808/Leet-Collection/main/337-house-robber-iii/house-robber-iii.java",
+      "github_url": "https://github.com/shritej1808/Leet-Collection/tree/main/337-house-robber-iii",
+      "leetcode_url": "https://leetcode.com/problems/house-robber-iii/"
     },
     {
       "number": 347,
