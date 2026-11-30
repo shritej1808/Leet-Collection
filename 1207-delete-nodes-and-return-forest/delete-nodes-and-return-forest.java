@@ -14,28 +14,30 @@
  * }
  */
 class Solution {
-    Set<Integer> deleteSet=new HashSet<>();
     List<TreeNode> result=new ArrayList<>();
+        Set<Integer> deleteSet=new HashSet<>();
     public List<TreeNode> delNodes(TreeNode root, int[] to_delete) {
-        for(int val: to_delete){
+        for(int val:to_delete){
             deleteSet.add(val);
         }
         dfs(root,null);
         return result;
-        
     }
-    private void dfs(TreeNode node,TreeNode parent ){
-        if(node==null) {return;}
+    private void dfs(TreeNode node,TreeNode parent){
+        if(node==null){
+            return;
+        }
         if(deleteSet.contains(node.val)){
             if(parent!=null){
-                if(parent.left==node){
-                    parent.left=null;
-                }
-                else{
-                    parent.right=null;
-                }
+            if(parent.left==node){
+                parent.left=null;
             }
-            dfs(node.left,null);
+            else{
+                parent.right=null;
+            }
+            
+        }
+        dfs(node.left,null);
             dfs(node.right,null);
         }
         else{
