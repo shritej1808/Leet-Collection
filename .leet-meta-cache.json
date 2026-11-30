@@ -110,6 +110,17 @@
       "Binary Tree"
     ]
   },
+  "delete-nodes-and-return-forest": {
+    "difficulty": "Medium",
+    "title": "Delete Nodes And Return Forest",
+    "topics": [
+      "Array",
+      "Hash Table",
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree"
+    ]
+  },
   "diagonal-traverse": {
     "difficulty": "Medium",
     "title": "Diagonal Traverse",
