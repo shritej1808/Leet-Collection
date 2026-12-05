@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T04:14:45+00:00",
+  "generated_at": "2026-12-05T08:12:02+00:00",
   "repo": "shritej1808/Leet-Collection",
   "problems": [
     {
@@ -1398,6 +1398,28 @@
       "raw_url": "https://raw.githubusercontent.com/shritej1808/Leet-Collection/main/2411-spiral-matrix-iv/spiral-matrix-iv.java",
       "github_url": "https://github.com/shritej1808/Leet-Collection/tree/main/2411-spiral-matrix-iv",
       "leetcode_url": "https://leetcode.com/problems/spiral-matrix-iv/"
+    },
+    {
+      "number": 2545,
+      "slug": "height-of-binary-tree-after-subtree-removal-queries",
+      "folder": "2545-height-of-binary-tree-after-subtree-removal-queries",
+      "title": "Height of Binary Tree After Subtree Removal Queries",
+      "difficulty": "Hard",
+      "topics": [
+        "Array",
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "solution_file": "height-of-binary-tree-after-subtree-removal-queries.java",
+      "date": "2026-12-05",
+      "raw_url": "https://raw.githubusercontent.com/shritej1808/Leet-Collection/main/2545-height-of-binary-tree-after-subtree-removal-queries/height-of-binary-tree-after-subtree-removal-queries.java",
+      "github_url": "https://github.com/shritej1808/Leet-Collection/tree/main/2545-height-of-binary-tree-after-subtree-removal-queries",
+      "leetcode_url": "https://leetcode.com/problems/height-of-binary-tree-after-subtree-removal-queries/"
     }
   ],
   "achievements": [

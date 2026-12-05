@@ -239,6 +239,17 @@
       "Floyd's Cycle Finding Algorithm"
     ]
   },
+  "height-of-binary-tree-after-subtree-removal-queries": {
+    "difficulty": "Hard",
+    "title": "Height of Binary Tree After Subtree Removal Queries",
+    "topics": [
+      "Array",
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Tree"
+    ]
+  },
   "house-robber-iii": {
     "difficulty": "Medium",
     "title": "House Robber III",
