@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Medium-39-FFA116?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Hard-4-FF4C4C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Trophies-10/13-FFD700?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Last%20Updated-2026-12-05.08%3A36.UTC-444?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Last%20Updated-2026-12-05.11%3A55.UTC-444?style=for-the-badge" />
 </p>
 
 > ℹ️ Set the `LEETCODE_USERNAME` repo variable to show a live LeetCode stats card + submission heatmap here.
@@ -105,4 +105,4 @@
 | 2545 | [Height of Binary Tree After Subtree Removal Queries](https://leetcode.com/problems/height-of-binary-tree-after-subtree-removal-queries/) <br/> [2545-height-of-binary-tree-after-subtree-removal-queries](./2545-height-of-binary-tree-after-subtree-removal-queries) | 🔴 Hard | Java | Array, Tree, Depth-First Search… | 2026-12-05 |
 
 ---
-<p align="center"><sub>Auto-generated on 2026-12-05 08:36 UTC by <code>scripts/generate_readme.py</code> · <a href="https://github.com/shritej1808/Leet-Collection/actions">view workflow runs</a></sub></p>
+<p align="center"><sub>Auto-generated on 2026-12-05 11:55 UTC by <code>scripts/generate_readme.py</code> · <a href="https://github.com/shritej1808/Leet-Collection/actions">view workflow runs</a></sub></p>
