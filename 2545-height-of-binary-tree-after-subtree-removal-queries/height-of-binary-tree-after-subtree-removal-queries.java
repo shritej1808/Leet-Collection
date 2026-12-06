@@ -35,13 +35,12 @@ class Solution {
         return height[root.val];
     }
     private void dfs(TreeNode root,int depth,int maxHeight){
-        if(root==null) return;
+        if (root==null) return ;
         ans[root.val]=maxHeight;
         dfs(root.left,depth+1,Math.max(maxHeight,depth+1+getHeight(root.right)));
         dfs(root.right,depth+1,Math.max(maxHeight,depth+1+getHeight(root.left)));
-
     }
     private int getHeight(TreeNode node){
-        return (node==null)? -1:height[node.val];
+       return (node==null) ?-1:height[node.val];
     }
 }
