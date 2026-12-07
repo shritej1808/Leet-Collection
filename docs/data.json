@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:21:45+00:00",
+  "generated_at": "2026-12-07T14:23:09+00:00",
   "repo": "shritej1808/Leet-Collection",
   "problems": [
     {
@@ -622,6 +622,27 @@
       "raw_url": "https://raw.githubusercontent.com/shritej1808/Leet-Collection/main/189-rotate-array/rotate-array.java",
       "github_url": "https://github.com/shritej1808/Leet-Collection/tree/main/189-rotate-array",
       "leetcode_url": "https://leetcode.com/problems/rotate-array/"
+    },
+    {
+      "number": 199,
+      "slug": "binary-tree-right-side-view",
+      "folder": "199-binary-tree-right-side-view",
+      "title": "Binary Tree Right Side View",
+      "difficulty": "Medium",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "solution_file": "binary-tree-right-side-view.java",
+      "date": "2026-12-07",
+      "raw_url": "https://raw.githubusercontent.com/shritej1808/Leet-Collection/main/199-binary-tree-right-side-view/binary-tree-right-side-view.java",
+      "github_url": "https://github.com/shritej1808/Leet-Collection/tree/main/199-binary-tree-right-side-view",
+      "leetcode_url": "https://leetcode.com/problems/binary-tree-right-side-view/"
     },
     {
       "number": 202,

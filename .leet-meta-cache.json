@@ -81,6 +81,16 @@
       "Binary Tree"
     ]
   },
+  "binary-tree-right-side-view": {
+    "difficulty": "Medium",
+    "title": "Binary Tree Right Side View",
+    "topics": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Tree"
+    ]
+  },
   "construct-binary-tree-from-preorder-and-inorder-traversal": {
     "difficulty": "Medium",
     "title": "Construct Binary Tree from Preorder and Inorder Traversal",
