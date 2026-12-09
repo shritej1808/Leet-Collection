@@ -176,6 +176,16 @@
       "Hash Table"
     ]
   },
+  "find-largest-value-in-each-tree-row": {
+    "difficulty": "Medium",
+    "title": "Find Largest Value in Each Tree Row",
+    "topics": [
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Tree"
+    ]
+  },
   "find-mode-in-binary-search-tree": {
     "difficulty": "Easy",
     "title": "Find Mode in Binary Search Tree",
