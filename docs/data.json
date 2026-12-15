@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:11:53+00:00",
+  "generated_at": "2026-12-15T16:08:14+00:00",
   "repo": "shritej1808/Leet-Collection",
   "problems": [
     {
@@ -1372,6 +1372,27 @@
       "raw_url": "https://raw.githubusercontent.com/shritej1808/Leet-Collection/main/1046-max-consecutive-ones-iii/max-consecutive-ones-iii.java",
       "github_url": "https://github.com/shritej1808/Leet-Collection/tree/main/1046-max-consecutive-ones-iii",
       "leetcode_url": "https://leetcode.com/problems/max-consecutive-ones-iii/"
+    },
+    {
+      "number": 1116,
+      "slug": "maximum-level-sum-of-a-binary-tree",
+      "folder": "1116-maximum-level-sum-of-a-binary-tree",
+      "title": "Maximum Level Sum of a Binary Tree",
+      "difficulty": "Medium",
+      "topics": [
+        "Tree",
+        "Depth-First Search",
+        "Breadth-First Search",
+        "Binary Tree"
+      ],
+      "languages": [
+        "Java"
+      ],
+      "solution_file": "maximum-level-sum-of-a-binary-tree.java",
+      "date": "2026-12-15",
+      "raw_url": "https://raw.githubusercontent.com/shritej1808/Leet-Collection/main/1116-maximum-level-sum-of-a-binary-tree/maximum-level-sum-of-a-binary-tree.java",
+      "github_url": "https://github.com/shritej1808/Leet-Collection/tree/main/1116-maximum-level-sum-of-a-binary-tree",
+      "leetcode_url": "https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/"
     },
     {
       "number": 1207,

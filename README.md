@@ -2,12 +2,12 @@
 <p align="center">Auto-generated LeetCode solution archive, synced with <a href="https://github.com/3ba2ii/LeetSync">LeetSync</a> and self-updating on every push.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Solved-72-5865F2?style=for-the-badge" alt="total solved" />
+  <img src="https://img.shields.io/badge/Solved-73-5865F2?style=for-the-badge" alt="total solved" />
   <img src="https://img.shields.io/badge/Easy-26-3CB371?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Medium-42-FFA116?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Medium-43-FFA116?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Hard-4-FF4C4C?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Trophies-10/13-FFD700?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Last%20Updated-2026-12-14.19%3A11.UTC-444?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Last%20Updated-2026-12-15.16%3A08.UTC-444?style=for-the-badge" />
 </p>
 
 > ℹ️ Set the `LEETCODE_USERNAME` repo variable to show a live LeetCode stats card + submission heatmap here.
@@ -26,8 +26,8 @@
 ## 📊 Breakdown
 
 <p align="center">
-  <img src="https://quickchart.io/chart?c=%7B%22type%22%3A%20%22doughnut%22%2C%20%22data%22%3A%20%7B%22labels%22%3A%20%5B%22Easy%22%2C%20%22Medium%22%2C%20%22Hard%22%5D%2C%20%22datasets%22%3A%20%5B%7B%22data%22%3A%20%5B26%2C%2042%2C%204%5D%2C%20%22backgroundColor%22%3A%20%5B%22%233CB371%22%2C%20%22%23FFA116%22%2C%20%22%23FF4C4C%22%5D%7D%5D%7D%2C%20%22options%22%3A%20%7B%22plugins%22%3A%20%7B%22legend%22%3A%20%7B%22labels%22%3A%20%7B%22color%22%3A%20%22gray%22%2C%20%22font%22%3A%20%7B%22size%22%3A%2014%7D%7D%7D%2C%20%22title%22%3A%20%7B%22display%22%3A%20true%2C%20%22text%22%3A%20%22Solved%20by%20Difficulty%22%2C%20%22color%22%3A%20%22gray%22%7D%7D%7D%7D&backgroundColor=transparent&width=380&height=260" alt="difficulty breakdown" width="380"/>
-  <img src="https://quickchart.io/chart?c=%7B%22type%22%3A%20%22bar%22%2C%20%22data%22%3A%20%7B%22labels%22%3A%20%5B%22Array%22%2C%20%22Tree%22%2C%20%22Binary%20Tree%22%2C%20%22Depth-First%20Search%22%2C%20%22Hash%20Table%22%2C%20%22Linked%20List%22%2C%20%22Two%20Pointers%22%2C%20%22Breadth-First%20Search%22%5D%2C%20%22datasets%22%3A%20%5B%7B%22label%22%3A%20%22Problems%22%2C%20%22data%22%3A%20%5B30%2C%2024%2C%2024%2C%2020%2C%2018%2C%2017%2C%2014%2C%2010%5D%2C%20%22backgroundColor%22%3A%20%22%235865F2%22%7D%5D%7D%2C%20%22options%22%3A%20%7B%22indexAxis%22%3A%20%22y%22%2C%20%22plugins%22%3A%20%7B%22legend%22%3A%20%7B%22display%22%3A%20false%7D%2C%20%22title%22%3A%20%7B%22display%22%3A%20true%2C%20%22text%22%3A%20%22Top%20Topics%22%2C%20%22color%22%3A%20%22gray%22%7D%7D%2C%20%22scales%22%3A%20%7B%22x%22%3A%20%7B%22ticks%22%3A%20%7B%22color%22%3A%20%22gray%22%7D%7D%2C%20%22y%22%3A%20%7B%22ticks%22%3A%20%7B%22color%22%3A%20%22gray%22%7D%7D%7D%7D%7D&backgroundColor=transparent&width=420&height=280" alt="top topics" width="420"/>
+  <img src="https://quickchart.io/chart?c=%7B%22type%22%3A%20%22doughnut%22%2C%20%22data%22%3A%20%7B%22labels%22%3A%20%5B%22Easy%22%2C%20%22Medium%22%2C%20%22Hard%22%5D%2C%20%22datasets%22%3A%20%5B%7B%22data%22%3A%20%5B26%2C%2043%2C%204%5D%2C%20%22backgroundColor%22%3A%20%5B%22%233CB371%22%2C%20%22%23FFA116%22%2C%20%22%23FF4C4C%22%5D%7D%5D%7D%2C%20%22options%22%3A%20%7B%22plugins%22%3A%20%7B%22legend%22%3A%20%7B%22labels%22%3A%20%7B%22color%22%3A%20%22gray%22%2C%20%22font%22%3A%20%7B%22size%22%3A%2014%7D%7D%7D%2C%20%22title%22%3A%20%7B%22display%22%3A%20true%2C%20%22text%22%3A%20%22Solved%20by%20Difficulty%22%2C%20%22color%22%3A%20%22gray%22%7D%7D%7D%7D&backgroundColor=transparent&width=380&height=260" alt="difficulty breakdown" width="380"/>
+  <img src="https://quickchart.io/chart?c=%7B%22type%22%3A%20%22bar%22%2C%20%22data%22%3A%20%7B%22labels%22%3A%20%5B%22Array%22%2C%20%22Tree%22%2C%20%22Binary%20Tree%22%2C%20%22Depth-First%20Search%22%2C%20%22Hash%20Table%22%2C%20%22Linked%20List%22%2C%20%22Two%20Pointers%22%2C%20%22Breadth-First%20Search%22%5D%2C%20%22datasets%22%3A%20%5B%7B%22label%22%3A%20%22Problems%22%2C%20%22data%22%3A%20%5B30%2C%2025%2C%2025%2C%2021%2C%2018%2C%2017%2C%2014%2C%2011%5D%2C%20%22backgroundColor%22%3A%20%22%235865F2%22%7D%5D%7D%2C%20%22options%22%3A%20%7B%22indexAxis%22%3A%20%22y%22%2C%20%22plugins%22%3A%20%7B%22legend%22%3A%20%7B%22display%22%3A%20false%7D%2C%20%22title%22%3A%20%7B%22display%22%3A%20true%2C%20%22text%22%3A%20%22Top%20Topics%22%2C%20%22color%22%3A%20%22gray%22%7D%7D%2C%20%22scales%22%3A%20%7B%22x%22%3A%20%7B%22ticks%22%3A%20%7B%22color%22%3A%20%22gray%22%7D%7D%2C%20%22y%22%3A%20%7B%22ticks%22%3A%20%7B%22color%22%3A%20%22gray%22%7D%7D%7D%7D%7D&backgroundColor=transparent&width=420&height=280" alt="top topics" width="420"/>
 </p>
 
 ## 📚 Solutions
@@ -101,6 +101,7 @@
 | 921 | [Spiral Matrix III](https://leetcode.com/problems/spiral-matrix-iii/) <br/> [921-spiral-matrix-iii](./921-spiral-matrix-iii) | 🟡 Medium | Java | Array, Matrix, Simulation | 2026-08-29 |
 | 1030 | [Smallest String Starting From Leaf](https://leetcode.com/problems/smallest-string-starting-from-leaf/) <br/> [1030-smallest-string-starting-from-leaf](./1030-smallest-string-starting-from-leaf) | 🟡 Medium | Java | String, Backtracking, Tree… | 2026-10-09 |
 | 1046 | [Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) <br/> [1046-max-consecutive-ones-iii](./1046-max-consecutive-ones-iii) | 🟡 Medium | Java | Array, Binary Search, Sliding Window… | 2026-09-07 |
+| 1116 | [Maximum Level Sum of a Binary Tree](https://leetcode.com/problems/maximum-level-sum-of-a-binary-tree/) <br/> [1116-maximum-level-sum-of-a-binary-tree](./1116-maximum-level-sum-of-a-binary-tree) | 🟡 Medium | Java | Tree, Depth-First Search, Breadth-First Search… | 2026-12-15 |
 | 1207 | [Delete Nodes And Return Forest](https://leetcode.com/problems/delete-nodes-and-return-forest/) <br/> [1207-delete-nodes-and-return-forest](./1207-delete-nodes-and-return-forest) | 🟡 Medium | Java | Array, Hash Table, Tree… | 2026-11-30 |
 | 1477 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) <br/> [1477-product-of-the-last-k-numbers](./1477-product-of-the-last-k-numbers) | 🟡 Medium | Java | Array, Math, Design… | 2026-09-08 |
 | 1966 | [Frequency of the Most Frequent Element](https://leetcode.com/problems/frequency-of-the-most-frequent-element/) <br/> [1966-frequency-of-the-most-frequent-element](./1966-frequency-of-the-most-frequent-element) | 🟡 Medium | Java | Array, Binary Search, Greedy… | 2026-09-09 |
@@ -108,4 +109,4 @@
 | 2545 | [Height of Binary Tree After Subtree Removal Queries](https://leetcode.com/problems/height-of-binary-tree-after-subtree-removal-queries/) <br/> [2545-height-of-binary-tree-after-subtree-removal-queries](./2545-height-of-binary-tree-after-subtree-removal-queries) | 🔴 Hard | Java | Array, Tree, Depth-First Search… | 2026-12-05 |
 
 ---
-<p align="center"><sub>Auto-generated on 2026-12-14 19:11 UTC by <code>scripts/generate_readme.py</code> · <a href="https://github.com/shritej1808/Leet-Collection/actions">view workflow runs</a></sub></p>
+<p align="center"><sub>Auto-generated on 2026-12-15 16:08 UTC by <code>scripts/generate_readme.py</code> · <a href="https://github.com/shritej1808/Leet-Collection/actions">view workflow runs</a></sub></p>
