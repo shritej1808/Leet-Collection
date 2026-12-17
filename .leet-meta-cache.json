@@ -60,6 +60,15 @@
       "Binary Tree"
     ]
   },
+  "binary-tree-level-order-traversal": {
+    "difficulty": "Medium",
+    "title": "Binary Tree Level Order Traversal",
+    "topics": [
+      "Tree",
+      "Breadth-First Search",
+      "Binary Tree"
+    ]
+  },
   "binary-tree-paths": {
     "difficulty": "Easy",
     "title": "Binary Tree Paths",
